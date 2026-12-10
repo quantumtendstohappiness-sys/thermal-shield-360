@@ -12,14 +12,14 @@
     "source": "NASA POWER",
     "source_id": "nasa_power",
     "data_type": "reanalysis",
-    "observation_timestamp_utc": "2026120723",
-    "retrieved_at": "2026-12-09T21:05:19.174Z",
+    "observation_timestamp_utc": "2026120823",
+    "retrieved_at": "2026-12-10T09:41:55.930Z",
     "environment": {
-      "air_temperature_c": 17.6,
-      "relative_humidity_pct": 76.06,
-      "wind_speed_ms": 2.22,
-      "nasa_wet_bulb_related_c": 15.49,
-      "dew_point_c": 13.39,
+      "air_temperature_c": 18.55,
+      "relative_humidity_pct": 70.45,
+      "wind_speed_ms": 2.09,
+      "nasa_wet_bulb_related_c": 15.85,
+      "dew_point_c": 13.16,
       "solar_radiation_wm2": null
     },
     "provenance": {
